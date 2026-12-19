@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.27.2"
+  version: "1.28.0"
 
 package:
   name: delve
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/go-delve/delve/archive/v${{ version }}.tar.gz
-  sha256: 8ea5979dfc5978c9690dc1dd533a830815441dd33617f4a61bcdff7d2c3c7e90
+  sha256: 44cb6f1a7a4163b1f7782eeaa8ad98747c8d3067cd4ee97fb6128ee1c227dcda
 
 build:
   number: 0
